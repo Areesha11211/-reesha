@@ -1,0 +1,26 @@
+# -reesha
+# Library Management System
+
+## 📌 Description
+This project is a desktop-based Library Management System developed using Java Swing and Oracle Database. It is designed to automate library operations and manage records efficiently.
+
+## 🚀 Features
+- User authentication (Login system)
+- Add, update, and delete books
+- Manage student records
+- Issue and return books
+- Database integration with Oracle
+
+## 🛠️ Technologies Used
+- Java (Swing)
+- Oracle Database
+- SQL
+- Object-Oriented Programming (OOP)
+
+## 🎯 Purpose
+The purpose of this project is to simplify the manual library system by providing a digital solution for managing books and student records efficiently.
+
+## ▶️ How to Run
+1. Open the project in your IDE
+2. Configure Oracle Database connection
+3. Run the main Java file
